@@ -1,0 +1,4 @@
+engine/local.json
+__pycache__/
+*.wav
+*.mp4

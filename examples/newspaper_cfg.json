@@ -1,0 +1,23 @@
+{
+ "name": "newspaper",
+ "phrase_px": 520,
+ "voice_file": "myvoice.wav",
+ "voice": [
+  70.27,
+  75.1
+ ],
+ "first_cut": 71.0,
+ "hold_at": 72.95,
+ "tail": 0.4,
+ "order": [
+  "article01",
+  "article02",
+  "...at least 15 short names from urls.json...",
+  "last_article"
+ ],
+ "slow_gaps": [
+  8,
+  7
+ ],
+ "twos": 11
+}

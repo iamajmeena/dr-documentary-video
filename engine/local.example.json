@@ -1,0 +1,5 @@
+{
+ "sfx_lib": "/path/to/your/sound/library",
+ "voice_cut": "/path/to/cut_list.json",
+ "media_root": "/path/to/project/media/"
+}
